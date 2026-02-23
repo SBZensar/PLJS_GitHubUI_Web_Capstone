@@ -40,14 +40,14 @@ test.describe('GitHub Logout Scenarios', () => {
 
     // ── Step 1: Click the profile avatar to open the user dropdown ────────────
     await logoutPage.clickProfileAvatar();
-    console.log('[Step 1] Profile avatar clicked – dropdown open');
+    console.log('[Step 1] Profile avatar clicked dropdown open');
 
     // Assert the Sign out button is now visible inside the dropdown
     await expect(logoutPage.signOutButton).toBeVisible();
 
     // ── Step 2: Click "Sign out" in the dropdown ──────────────────────────────
     await logoutPage.clickSignOut();
-    console.log('[Step 2] Clicked "Sign out" – on confirmation page');
+    console.log('[Step 2] Clicked "Sign out" on confirmation page');
 
     // Assert the "Sign out from all accounts" button is now visible
     await expect(logoutPage.signOutAllAccountsButton).toBeVisible();

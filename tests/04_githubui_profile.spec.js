@@ -62,7 +62,7 @@ test.describe('GitHub Profile & Repositories Navigation', () => {
     // Assert – URL contains ?tab=repositories
     const isTabActive = await profilePage.isRepositoriesTabActive();
     expect(isTabActive).toBe(true);
-    console.log(`[Step 3 Assert] Repositories tab is active – URL: ${profilePage.getCurrentUrl()}`);
+    console.log(`[Step 3 Assert] Repositories tab is active URL: ${profilePage.getCurrentUrl()}`);
 
     // Assert – the repository list container is rendered
     const isListVisible = await profilePage.isRepositoryListVisible();

@@ -43,8 +43,6 @@ test.describe('GitHub Sign-In Scenarios', () => {
     console.log(`Error message displayed: "${errorMessage.trim()}"`);
 
     // GitHub shows "Incorrect username or password." for bad credentials
-    expect(errorMessage.toLowerCase()).toMatch(
-      /incorrect username or password|authentication failed|invalid/i
-    );
+    expect(errorMessage.toLowerCase()).toMatch(/incorrect username or password|authentication failed|invalid/i);
   });
 });

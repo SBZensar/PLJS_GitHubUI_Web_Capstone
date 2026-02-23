@@ -3,8 +3,8 @@
 const TEST_DATA = {
   validUser: {
     username: process.env.GITHUB_USERNAME || 'bathalasubbu',
-    password: process.env.GITHUB_PASSWORD || 'Orsmg8ma@',
-    email: process.env.GITHUB_EMAIL || 'bathala.subbu.ai@gmail.com',
+    password: process.env.GITHUB_PASSWORD || 'Orsmg6ma@2155',
+    email: process.env.GITHUB_EMAIL || 's.bathala@zensar.com',
   },
   invalidUser: {
     username: process.env.GITHUB_USERNAME || 'bathalasubbu2155',
