@@ -2,12 +2,12 @@
 
 const TEST_DATA = {
   validUser: {
-    username: process.env.GITHUB_USERNAME || 'bathalasubbu',
+    username: process.env.GITHUB_USERNAME || 'SBZensar',
     password: process.env.GITHUB_PASSWORD || 'Orsmg6ma@2155',
     email: process.env.GITHUB_EMAIL || 's.bathala@zensar.com',
   },
   invalidUser: {
-    username: process.env.GITHUB_USERNAME || 'bathalasubbu2155',
+    username: process.env.GITHUB_USERNAME || 'SBZensar2155',
     password: 'InvalidPassword123!',
   },
   repository: {
